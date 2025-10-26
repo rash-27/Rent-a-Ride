@@ -22,18 +22,18 @@
 
 {% block body %}
 <table class="table my-3 container">
-    <thead class="thead-dark">
+    <thead style="text-align: center;" class="thead-dark">
       <tr>
         <th scope="col">Sno</th>
         <th scope="col">Taken By</th>
         <th scope="col">Given By</th>
         <th scope="col">From time</th>
         <th scope="col">To time</th>
-        <th scope="col">Price</th>
+        <th scope="col">Cost</th>
         <th scope="col">Rating</th>
       </tr>
     </thead>
-    <tbody>
+    <tbody style="text-align: center;background-color: azure; border-radius: 15px;">
         {% for i in transactions %}
       <tr>
         <th scope="row">{{forloop.counter}}</th>
@@ -41,7 +41,7 @@
         <td>{{i.username2}}</td>
         <td>{{i.from_time}}</td>
         <td>{{i.to_time}}</td>
-        <td>{{i.price}}</td>
+        <td>{{ i.cost|default:"N/A" }}</td>
         <td>{{i.rating}}</td>
 
       </tr>

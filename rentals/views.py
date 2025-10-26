@@ -238,7 +238,8 @@ def bookingaccept(request,user,username):
             username1 = username1,
             username2 = username2,
             from_time = from_time,
-            to_time = to_time
+            to_time = to_time,
+            cost = name1.cycle_pricing
         )
 
 
@@ -322,13 +323,30 @@ def update(request,user):
         cycle_price = request.POST.get('cycle_price')
         phone_no = request.POST.get('phone_no')
         cycle_image = request.FILES.get('cycle_image')
+
+        if(phone_no==''):
+            print('new phone empty')
+            phone_no = x.phone_no
+
+        if(cycle_desc==''):
+            print('new desc empty')
+            cycle_desc = x.cycle_details
+
+        if(cycle_price==''):
+            print('new price empty')
+            cycle_price = x.cycle_pricing
+
+        if(cycle_image==None):
+            print('new image empty')
+            cycle_image = x.cycle_img
+        
         x.phone_no = phone_no
-        x.cycle_image = cycle_image
-        x.cycle_price = cycle_price
-        x.cycle_desc = cycle_desc
+        x.cycle_img = cycle_image
+        x.cycle_pricing = cycle_price
+        x.cycle_details = cycle_desc
         x.save()
         messages.info(request,'Your account is Successsfully Updated')
-        return render('/'+user+'/Update')
+        return redirect('/'+user)
     return render(request,'userupdate.html',context)
 
 

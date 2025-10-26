@@ -8,7 +8,7 @@
       <a class="nav-link" href="/">Home <span class="sr-only">(current)</span></a>  
     </li>
     <li class="nav-item ">
-      <a class="nav-link" href="/">About Us<span class="sr-only">(current)</span></a>
+      <a class="nav-link" href="/#about">About Us<span class="sr-only">(current)</span></a>
     </li>
 </ul>
 {% endblock %}
@@ -79,7 +79,7 @@
                 </div>
             </div>
             <div class="col-md-6">
-                <img src="{% static 'rentals/cycles.avif' %}" alt="BikeShare" class="img-fluid">
+                <img style="border-radius:15px;" src="{% static 'rentals/cycles.avif' %}" alt="BikeShare" class="img-fluid">
             </div>
         </div>
     </div>
@@ -90,7 +90,7 @@
     <div class="container">
         <div class="row">
             <div class="col-md-6">
-                <img src="{% static 'rentals/bicycle.jpg' %}" alt="Advantages" class="img-fluid">
+                <img style="border-radius:15px;" src="{% static 'rentals/bicycle.jpg' %}" alt="Advantages" class="img-fluid">
             </div>
             <div class="col-md-6">
                 <div class="section-content">
@@ -106,9 +106,17 @@
         </div>
     </div>
 </section>
-<div class="container">
+<div id="about" class="container">
     <h2>About Us</h2>
     <hr>
+<div class="about-section">
+    <ul>
+        <li>Our Project’s aim is to connect people who want to rent bicycles to each other.</li>
+        <li>This will benefit the environment and also help students earn a side income.</li>
+        <li>Students who borrow the cycles will also be free from the burden of not having it when it is needed.</li>
+    </ul>
 
+    <p>It will GREATLY help Green campus initiative of our college due to readily available cycles.</p>
+</div>
 </div>
 {% endblock %}

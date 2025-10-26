@@ -64,6 +64,8 @@ python manage.py runserver
 python manage.py runserver <port_number>
 ```
 
-#  
+- Note : To see render images in dev mode you need to enable DEBUG mode in settings.py
+
+#
 
 ***Feel free to raise issues and solve them , i'll merge them into my code*** 
